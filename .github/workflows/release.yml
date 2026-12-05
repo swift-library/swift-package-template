@@ -12,7 +12,7 @@ jobs:
     needs: validate
     permissions:
       contents: write
-    uses: swift-library/github-workflows/.github/workflows/swift-package-release.yml@17e33c3a130ed207bcf80ccfbbe54fcd481d953b
+    uses: swift-library/github-workflows/.github/workflows/swift-package-release.yml@9295c85464431165234e1e0d25e0b1d710d8e4e2
     with:
       tag: ${{ github.ref_name }}
       accepted_commit: ${{ github.sha }}
