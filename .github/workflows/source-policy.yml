@@ -11,4 +11,4 @@ permissions:
   contents: read
 jobs:
   policy:
-    uses: swift-library/github-workflows/.github/workflows/policy.yml@17e33c3a130ed207bcf80ccfbbe54fcd481d953b
+    uses: swift-library/github-workflows/.github/workflows/policy.yml@9295c85464431165234e1e0d25e0b1d710d8e4e2
